@@ -1,0 +1,11 @@
+{
+  "run": "win4096_max_iters_500",
+  "checkpoint": "model_499.pt",
+  "episodes": 10,
+  "successes": 8,
+  "grasps": 10,
+  "success_rate": 0.8,
+  "eval_mean_return": 1430.535742521286,
+  "final_training_mean_reward": 1281.06494140625,
+  "final_training_step": 499
+}

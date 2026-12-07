@@ -1,0 +1,11 @@
+{
+  "run": "win4096_floor_2_5",
+  "checkpoint": "model_1000.pt",
+  "episodes": 10,
+  "successes": 10,
+  "grasps": 10,
+  "success_rate": 1.0,
+  "eval_mean_return": 1520.9423427939414,
+  "final_training_mean_reward": 1739.3948974609375,
+  "final_training_step": 1000
+}

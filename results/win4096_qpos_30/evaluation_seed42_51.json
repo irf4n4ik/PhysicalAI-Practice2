@@ -1,0 +1,11 @@
+{
+  "run": "win4096_qpos_30",
+  "checkpoint": "model_1000.pt",
+  "episodes": 10,
+  "successes": 0,
+  "grasps": 0,
+  "success_rate": 0.0,
+  "eval_mean_return": 106.89166157841683,
+  "final_training_mean_reward": 4535.83544921875,
+  "final_training_step": 1000
+}
